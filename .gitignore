@@ -1,0 +1,5 @@
+**/bin/
+**/obj/
+**/node_modules/
+Fido2Poc/wwwroot/
+Fido2Poc/fido2.db*
